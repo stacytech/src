@@ -1,0 +1,446 @@
+.nav{
+    text-align: right;
+    justify-content: right;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 30px;
+    color: black !important;
+    background-color: rgb(238, 236, 236);
+    height: 5vh;
+    font-size: 13px;
+    text-decoration: none;
+    
+}
+.img{
+    position: relative;
+    right: 53rem;
+    top: 0.4rem;
+}
+.imgg{
+    position: relative;
+    right: 52rem;
+    top: 0.4rem;
+
+}
+header{
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: 15vh;
+    left: 0;
+    border-bottom: black 3px solid;
+}
+.nav2{
+    align-items: center;
+    justify-content: flex-start;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 260px;
+    font-size: 19px;
+    top: 2rem
+    
+    
+}
+
+
+.search-container{
+    position: relative;
+    justify-content: right;
+    left: 57rem;
+    bottom: 3rem;
+    width: 200px;
+    padding: 10px ;
+    border: 2px solid black;
+    border-radius: 25px;
+    outline: none;
+    font-size: 16px;
+    line-height: normal;
+    box-sizing: border-box;
+    
+    
+}
+.imggg{
+    position: relative;
+    right: 220px;
+    top: 0.5rem;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.slideshow-container {
+  position: relative;
+  width: 100%;
+  height: 800px;
+  margin-top: 60px;
+  overflow: hidden;
+  top: -60px;
+}
+
+.slideshow {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ 
+}
+
+.slideshow img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images fill the screen */
+  opacity: 0;
+   animation: slideAnimation 10s infinite; /* 5s per image x 3 images */
+}
+.slideshow img:nth-child(1){
+    animation-delay: 0s;
+}
+.slideshow img:nth-child(2){
+    animation-delay: -3.33s;
+}
+.slideshow img:nth-child(3){
+    animation-delay: -6.66s;
+}
+
+@keyframes slideAnimation{
+    0%{opacity: 1;}
+    33.33%{opacity: 1;}
+    33.34%{opacity: 0;}
+    100%{opacity: 0; }
+}
+.imgggg{
+ position: relative;
+    left: 71rem;
+    bottom: 5.3rem;
+    font-weight: bolder;
+}
+.imggggg{
+ position: relative;
+ left: 71rem;
+  bottom: 5.3rem;
+  font-weight: bolder;
+}
+.image img{
+    position: static;
+    width: 300px;
+    height: auto;
+    margin: 10px;
+    display: inline-block;
+
+}
+h2{
+    text-align: center;
+    justify-items: center;
+    top: -75rem;
+    position: relative;
+    font-weight: 700;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 80px;
+}
+p{
+    text-align: center;
+    justify-content: center;
+    top: -74rem;
+    position: relative;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    
+    
+}
+.imagee{
+    position: relative;
+    bottom: 70rem;
+    left: 218px;
+}
+.image2{
+    position: relative;
+    bottom: 74.4rem;
+    left: 329px;
+}
+.image3{
+    position: relative;
+    bottom: 78.9rem;
+    left: 427px;
+}
+.image4{
+    position: relative;
+    bottom: 85.2rem;
+    left: 545px;
+}
+.image5{
+    position: relative;
+    bottom: 91.5rem;
+    left: 640px;
+}
+.image6{
+    position: relative;
+    bottom: 97.9rem;
+    left: 750px;
+}
+.image7{
+    position: relative;
+    bottom: 104.7rem;
+    left: 880px;
+}
+.image8{
+    position: relative;
+    bottom: 109.9rem;
+    left: 995px;
+}
+.image9{
+    position: relative;
+    bottom: 108rem;
+    left: 218px;
+}
+.image10{
+    position: relative;
+    bottom: 113rem;
+    left: 329px;
+}
+.image11{
+    position: relative;
+    bottom: 119.4rem;
+    left: 427px;
+}
+.image12{
+    position: relative;
+    bottom: 125.2rem;
+    left: 539px;
+}
+.image13{
+    position: relative;
+    bottom: 131rem;
+    left: 640px;
+}
+.image14{
+    position: relative;
+    bottom: 136.9rem;
+    left: 760px;
+}
+.image15{
+    position: relative;
+    bottom: 142.7rem;
+    left: 880px;
+}
+.image16{
+    position: relative;
+    bottom: 148.5rem;
+    left: 995px;
+}
+.image17{
+    position: relative;
+    left: 600px;
+    bottom: 141rem;
+}
+.textt{
+    position: relative;
+    left: 420px;
+    bottom: 139rem;
+    
+
+}
+.text2{
+    position: relative;
+    bottom: 132rem;
+    left: 200px;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.pp{
+    position: relative;
+    top: 1rem;
+    right: 588px;
+    
+}
+.ppp{
+    position: relative;
+    top: 1rem;
+    right: 601px;
+}
+.shoes{
+   position: relative; 
+   bottom: 144.2rem;
+   left: 410px;
+   font-size: larger;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+}
+.txt1{
+    position: relative;
+    top: 1rem;
+    right: 594px;
+}
+.txt2{
+     position: relative;
+    top: 1rem;
+    right: 583px;
+}
+.txt3{
+    position: relative;
+    top: 1rem;
+    right: 578px;
+}
+.txt4{
+    position: relative;
+    top: 1rem;
+    right: 573px;
+}
+.clothing{
+    position: relative;
+    bottom: 156.4rem;
+    left: 630px;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.taxt1{
+    position: relative;
+    top: 1rem;
+    right: 585px;
+}
+.taxt2{
+    position: relative;
+    top: 1rem;
+    right: 574px;
+}
+.taxt3{
+    position: relative;
+    top: 1rem;
+    right: 605px;
+}
+.taxt4{
+    position: relative;
+    top: 1rem;
+    right: 548px;
+}
+.kidss{
+    position: relative;
+    bottom: 168.8rem;
+    left: 890px;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    
+}
+.txtt1{
+    position: relative;
+    top: 1rem;
+    right: 545px;
+}
+.txtt2{
+    position: relative;
+    top: 1rem;
+    right: 586px;
+}
+.txtt3{
+    position: relative;
+    top: 1rem;
+    right: 545px;
+}
+.txtt4{
+    position: relative;
+    top: 1rem;
+    right: 550px;
+}
+.hah{
+    border-bottom: 2px solid black;
+    position: relative;
+    bottom: 2600px;
+}
+.resources{
+    position: relative;
+    bottom: 160rem;
+    left: 3rem;
+}
+.helppp{
+    position: relative;
+    bottom: 173.6rem;
+    left: 17rem;
+    text-decoration: none;
+}
+.company{
+    position: relative;
+    bottom: 193.9rem;
+    left: 35rem;
+}
+.promotion{
+    position: relative;
+    bottom: 209.7rem;
+    left: 50rem;
+}
+.globe{
+    position: relative;
+    bottom: 18rem;
+    left: 17rem;
+}
+.us{
+    position: relative;
+    bottom: 0.5rem;
+}
+.resrvedby{
+    position: relative;
+    right: 46rem;
+    top: 3rem;
+   
+}
+.select{
+    right: 29rem;
+    position: relative;
+    top: 2rem;
+}
+
+.sale{
+    right: 20.5rem;
+    position: relative;
+    top: 1.1rem;
+}
+.use{
+    right: 14.5rem;
+    position: relative;
+   top: 0.0rem;
+}
+.privacy{
+    right: 8.5rem;
+    position: relative;
+   bottom: 1.2rem;
+}
+.yes{
+    position: relative;
+    bottom: 2.7rem;
+    right: 0rem;
+}
+.no{
+    position: relative;
+    right: 0rem;
+   bottom: 0.5rem;
+}
+.supply{
+    position: relative;
+    left: 13rem;
+   bottom: 4.3rem;
+}
+
+
+
+
+
+
+
+  
+    
